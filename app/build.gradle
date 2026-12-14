@@ -1,0 +1,9 @@
+plugins{id 'com.android.application'}
+android{
+ namespace 'com.lmproduce.graurd'
+ compileSdk 34
+ defaultConfig{applicationId 'com.lmproduce.graurd';minSdk 24;targetSdk 34;versionCode 1;versionName '1.0.0'}
+ signingConfigs{release{storeFile file('../graurd.keystore');storePassword 'graurd123';keyAlias 'graurd';keyPassword 'graurd123'}}
+ buildTypes{release{signingConfig signingConfigs.release;minifyEnabled false}debug{signingConfig signingConfigs.release}}
+ compileOptions{sourceCompatibility JavaVersion.VERSION_17;targetCompatibility JavaVersion.VERSION_17}
+}
